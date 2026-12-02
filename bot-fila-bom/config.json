@@ -1,0 +1,23 @@
+{
+  "_ayuda": [
+    "personas: una por cada integrante del grupo que entra con SU propia cuenta (máximo 6). También se cambia desde el menú, opción 6.",
+    "hora_venta: inicio de la venta (hora argentina).",
+    "id_funcion: 0 = avisa por cualquier función que habilite fila. Si sabés el idFuncion de BOM (aparece en la dirección al tocar Comprar), ponelo para que avise solo por esa.",
+    "intervalo_segundos: cada cuánto mira si se habilitó la fila (mínimo 5).",
+    "abrir_igual_minutos_antes: si no detecta la fila, abre el show igual esta cantidad de minutos antes de la venta.",
+    "navegador: vacío = busca solo Chrome, Edge, Brave o Firefox. Para usar uno en particular, poné la ruta completa al programa.",
+    "carpeta_perfiles: vacío = guarda los perfiles en la carpeta de datos de tu usuario (fuera de esta carpeta)."
+  ],
+  "personas": ["Yo"],
+  "show": "BOM - Lali & Miranda! (sábado 20/3, Quality Arena)",
+  "hora_venta": "2026-12-02T12:00:00-03:00",
+  "url_show": "https://tickets.qualitycenter.com/landing/bomm?idEspectaculoCartel=17812&cHashValidacion=8ce2fa0c8fd30f59437fc565b370c0b5a164aa8e",
+  "url_login": "https://tickets.qualitycenter.com/login",
+  "url_lista_fila": "https://tickets.qualitycenter.com/queue/performance-list.json",
+  "url_reloj": "https://queue.qualitycenter.com/api/queue",
+  "id_funcion": 0,
+  "intervalo_segundos": 10,
+  "abrir_igual_minutos_antes": 10,
+  "navegador": "",
+  "carpeta_perfiles": ""
+}
