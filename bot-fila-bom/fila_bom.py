@@ -355,7 +355,7 @@ def describir_reloj(reloj):
 def leer_lista(cfg):
     """Devuelve el conjunto de idFuncion que hoy tienen fila virtual habilitada.
     Es el mismo archivo público que lee la página de la ticketera, pedido igual
-    que lo pide ella. Ojo: el CDN puede servir una copia de hace unos minutos;
+    que lo pide ella. Ojo: el CDN puede servir una copia vieja (vi de más de una hora);
     es la misma que reciben los navegadores, por eso además está el plan B."""
     url = cfg["url_lista_fila"]
     url += ("&" if "?" in url else "?") + str(int(time.time() * 1000))

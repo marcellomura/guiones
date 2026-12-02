@@ -49,7 +49,7 @@ Lo que sí se puede hacer, y es lo que hace este bot: que **cada persona del gru
 
 Lo que **no** hace: no compra solo, no resuelve captchas, no crea cuentas y no esquiva ningún control.
 
-Un detalle técnico: la lista de funciones con fila pasa por un caché (CloudFront) que puede tardar unos minutos en actualizarse. Tu navegador usa la misma copia, así que el bot avisa más o menos cuando la página empieza a mandarte a la fila. Igual, por las dudas, existe el plan B.
+Un detalle técnico: la lista de funciones con fila pasa por un caché (CloudFront). Vi copias guardadas de más de una hora, así que si la ticketera no lo limpia al habilitar la fila, el aviso puede demorarse. Tu navegador usa esa misma copia, así que el bot avisa más o menos cuando la página empieza a mandarte a la fila. Por eso existe el plan B: si a las 11:50 no hubo aviso, probá "Comprar entradas" a mano.
 
 ## Plan para el miércoles 2/12
 
