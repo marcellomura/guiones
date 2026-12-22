@@ -11,12 +11,14 @@ import os
 import re
 import sys
 
+from reportlab import rl_config
 from reportlab.lib.pagesizes import A4
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfgen import canvas
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
+rl_config.useA85 = 0       # PDF binario: pesa menos y git no le toca los saltos de línea
 
 # --- Medidas (en puntos; Courier 12 = 10 caracteres por pulgada) ------------
 ANCHO, ALTO = A4
