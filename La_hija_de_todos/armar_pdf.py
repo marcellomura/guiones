@@ -146,7 +146,8 @@ def componer(elementos):
         """Renglones que hay que garantizar para no dejar huérfanos."""
         tipo, dato = e
         if tipo == "accion":
-            return 1 + min(2, sum(len(cortar(x, COL["accion"][1])) for x in dato))
+            n = sum(len(cortar(x, COL["accion"][1])) for x in dato)
+            return 1 + (2 if n >= 4 else n)    # con menos de 4 renglones no se parte
         if tipo == "habla":
             nombre, partes = dato
             n = 2
@@ -242,7 +243,8 @@ def componer(elementos):
                 if filas[k - 1][1].rstrip().endswith((".", "!", "?", "...", ":")):
                     corte = k
                     break
-                corte = corte or k
+                if resto() > 8:                    # a mitad de frase, solo si queda mucho hueco
+                    corte = corte or k
             if corte:
                 espacio(1)
                 poner("personaje", nombre)
